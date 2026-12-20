@@ -17,7 +17,8 @@ for _, folder in ipairs(folders) do
 	end
 end
 
-local ok, manifest = pcall(game.HttpGet, game, BASE_URL .. 'manifest.txt', true)
+local manifestUrl = BASE_URL .. 'manifest.txt?t=' .. tostring(math.floor(os.clock() * 1000))
+local ok, manifest = pcall(game.HttpGet, game, manifestUrl, true)
 if not ok or type(manifest) ~= 'string' or manifest:sub(1, 1) == '<' then
 	error('Could not download the Vapebutgay manifest: ' .. tostring(manifest))
 end

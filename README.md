@@ -25,7 +25,9 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/bensurmas-sys/vapebut
 
 This public build targets **Killstreak FFA** (`123238318158798`). The loader pulls the fork's built runtime from `dist/newvape/`; the original source and credits remain in this repository.
 
-The universal bundle is pruned to the original **Render** and **Legit** visual/HUD modules plus **Xray**; upstream movement, combat, utility, and other world modules are not included. The game-specific Killstreak FFA modules remain. Module enable states are saved locally per user and are not part of this repository, so a fresh install starts with everything off.
+The universal bundle is pruned to the original **Render** and **Legit** visual/HUD modules plus **Xray**; upstream movement, combat, utility, and other world modules are not included. The game-specific Killstreak FFA modules remain.
+
+On first run, the loader seeds the creator's saved Killstreak FFA config (`default123238318158798.txt`) and UI layout if those files are missing. Toggling modules/options in the Vape GUI then saves the user's own config locally. Existing profiles are never overwritten by the loader. To restore the shipped preset later, delete `newvape/profiles/default123238318158798.txt` and `newvape/profiles/10777546554.gui.txt`, then run the loader again.
 
 ## Possible Issues
 Half of the time its usually the scripting utility at fault, please make sure the utility meets certain quality standards such as.
