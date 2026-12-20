@@ -25,6 +25,8 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/bensurmas-sys/vapebut
 
 This public build targets **Killstreak FFA** (`123238318158798`). The loader pulls the fork's built runtime from `dist/newvape/`; the original source and credits remain in this repository.
 
+The universal bundle is pruned to the original **Render** and **Legit** visual/HUD modules plus **Xray**; upstream movement, combat, utility, and other world modules are not included. The game-specific Killstreak FFA modules remain. Module enable states are saved locally per user and are not part of this repository, so a fresh install starts with everything off.
+
 ## Possible Issues
 Half of the time its usually the scripting utility at fault, please make sure the utility meets certain quality standards such as.
 1. Supporting file functions & the debug library.
